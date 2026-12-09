@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: white;
+        height: 100vh;
+        padding: 50px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .container {
+        background-color: blue;
+        width: 70%;
+        height: 600px;
+        background-image: url('https://i.pinimg.com/1200x/64/b0/4e/64b04e029c9a3298730b52a32383d999.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .form {
+        backdrop-filter: blur(20px);
+        width: 400px;
+        height: 500px;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    h3 {
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+        color: white;
+    }
+
+    form input {
+        padding: 10px 10px;
+        border-style: none;
+        outline: none;
+        border-radius: 6px;
+
+    }
+
+    button {
+        background-color: orange;
+        padding: 12px;
+        border-radius: 8px;
+    }
+    .select{
+        display: flex;
+        flex-direction: column;
+        margin-top: 20px;
+        /* margin: 20px auto; */
+    }
+
+</style>
+
+<body>
+    <div class="container">
+        <form>
+            <div class="form">
+                <h3>Add Student</h3>
+                <label>Username</label>
+                <input type="text" placeholder="Enter Username">
+                <label>Password</label>
+                <input type="password" placeholder="Enter Password">
+                <label>Phone Number</label>
+                <input type="number" placeholder="Enter PhoneNumber">
+                <div class="select">
+                    <label>Select Gender</label>
+                    <select name="" id="">
+                        <option value="">Male</option>
+                        <option value="">Female</option>
+                    </select>
+                    <button class="btn" type="button">Add Student</button>
+                </div>
+
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>

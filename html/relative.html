@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        display: flex;
+        justify-content: center;
+        height: 100vh;
+        padding: 150px;
+    }
+    .parent{
+        width: 400px;
+        height: 400px;
+        background-color: red;
+        position: absolute;
+        border-radius: 50%;
+        background-repeat: no-repeat;
+        object-fit: cover;
+    }
+    .box{
+        position: relative;
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        left:310px;
+        top: 250px;
+        border-radius: 50%;
+
+    }
+</style>
+<body>
+    <div class="parent">
+        <img src="https://i.pinimg.com/736x/d1/11/36/d11136b5531ecc1ea1c38f7670445715.jpg" alt="">
+        <div class="box"></div>
+    </div>
+</body>
+</html>

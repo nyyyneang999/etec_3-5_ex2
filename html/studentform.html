@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: white;
+        display: flex;
+        justify-content: center;
+        height: 100vh;
+        padding: 60px;
+    }
+    .container{
+        border: 5px solid gainsboro;
+        padding: 0px 20px;
+    }
+    .container:hover{
+        background-color: whitesmoke;
+        transition: 0.2ms ease;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <h1>Student Register Form</h1>
+        <form action="">
+            <label for="">Full Name:</label>
+            <input type="text" placeholder="Username"><br><br>
+            <label for="">Email Address:</label>
+            <input type="email" placeholder="Email"><br><br>
+            <label for="">Password:</label>
+            <input type="password" placeholder="Password"><br><br>
+            <label for="">Date of Birth:</label>
+            <input type="date"><br><br>
+            <label for="">Gender:</label>
+            <input type="radio" name="gender"><label for="">Female</label>
+            <input type="radio" name="gender"><label for="">Male</label> <br><br>
+            <label for="">Course</label>
+            <select>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JAVA SCRIPT</option>
+            </select><br><br>
+            <label for="">Skills Your Have:</label><br>
+            <input type="checkbox"><span>HTML</span><br>
+            <input type="checkbox"><span>CSS</span><br>
+            <input type="checkbox"><span>JAVA SCRIPT</span><br><br>
+            <span>Additional Comments:</span><br>
+            <textarea name="" id="">Enter your comments</textarea><br><br>
+            <label for="">Upload your file:</label><br><br>
+            <input type="file"><br><br>
+            <input type="submit" value="Upload"><br><br>
+            <input type="submit" value="Register">
+        </form>
+    </div>
+</body>
+
+</html>

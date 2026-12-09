@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        transition: all 0.3s ease-in;
+    }
+    .box:hover{
+        scale: 1.1;
+    }
+
+    .box1{
+        width: 100px;
+        height: 100px;
+        background-color: rgb(0, 145, 255);
+        transition: all 0.3s ease-in;
+    }
+    .box1:hover{
+        transform: rotate(90deg);
+    }
+    .box2{
+        width: 100px;
+        height: 100px;
+        background-color: rgb(0, 255, 174);
+        transition: all 0.3s ease-in;
+    }
+    .box2:hover{
+        transform: translate(100px, 200px);
+    }
+
+</style>
+<body>
+    <div class="box"></div>
+    <div class="box1"></div>
+    <div class="box2"></div>
+</body>
+</html>

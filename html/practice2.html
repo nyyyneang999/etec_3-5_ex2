@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        background-color: white;
+        font-family: sans-serif;
+        display: flex;
+        justify-content: center;
+        padding: 50px;
+    }
+    .container{
+        width: 70%;
+        height: 600px;
+        background-color: white;
+        background-image: url("https://i.pinimg.com/1200x/95/a0/db/95a0dbe9ea3dd6cb31a1cd2fae11c5af.jpg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    form{
+        width: 400px;
+        height: 450px;
+        backdrop-filter: blur(20px);
+        margin: 100px auto;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: column;
+        padding: 8px;
+        font-size: 16px;
+    }
+    form label{
+        padding: 10px;
+    }
+    form input{
+        padding: 5px;
+        border-radius: 8px;
+        border-style: none;
+        outline: none;
+        background: transparent;
+        border-bottom: 2px solid rgb(64, 64, 64);
+    }
+    h1{
+        margin: 20px auto   ;
+    }
+    button{
+        background-color: rgb(0, 128, 255);
+        border-style: none;
+        padding: 10px;
+        border-radius: 8px;
+        margin: 8px 0px ;
+        color: white;
+    }
+    .checkbox{
+        padding-top: 10px;
+    }
+    span a i{
+        display: flex;
+        justify-content: flex-end;
+        margin-right: 20px;
+    }
+</style>
+<body>
+    <div class="container">
+        <form>
+            <h1>Welcome</h1>
+            <label>Username</label>
+            <input type="text" placeholder="Username">
+            <label>Email</label>
+            <input type="email" placeholder="Email">
+            <label>Password</label>
+            <input type="password" placeholder="Password">
+            <label>Remember me <input type="checkbox"></label>
+            <button type="submit">Login</button>
+            <span><a href="#"><i>Create Account</i></a></span>
+        </form>
+    </div>
+    <div class="container">
+        <form>
+            <h1>Register</h1>
+            <label>Full-Name</label>
+            <input type="text" placeholder="Full-Name">
+            <label>Email</label>
+            <input type="email" placeholder="Email">
+            <label>Password</label>
+            <input type="password" placeholder="Password">
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Password">
+            <label>Remember me <input type="checkbox"></label>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</body>
+</html>

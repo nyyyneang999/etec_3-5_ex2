@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    h1::before{
+        content: "I Love you";
+    }
+    h1::after{
+        content: "😞😞";
+    }
+    
+    h2::first-letter{
+        color: red;
+        font-size: 2rem;
+    }
+    h2::first-line{
+        color: blue;
+        font-size: 1.5rem;
+    }
+
+    h2::selection{
+        color:blue;
+        background-color: yellow;
+    }
+    input::placeholder{
+        color: red;
+        font-size: 1.5rem;
+    }
+
+
+</style>
+<body>
+    <select>
+        <option value="">Male</option>
+        <option value="">Female</option>
+        <option value="" disabled>Other</option>
+    </select>
+    <button disaled>Submit</button>
+    <input disabled type="text" placeholder="Enter your name"><br>
+    <input disabled type="password" placeholder="Enter your name">
+    <textarea name="" id="" cols="10" rows="10"></textarea>
+
+    <h1>Disable Elements</h1>
+    <h2>Ny Neang <br>
+        Lorem, ipsum.
+    </h2>
+</body>
+</html>

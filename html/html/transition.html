@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        transition: all 0.5s ease-in-out;
+        animation: kingneang 0.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes kingneang{
+        0%{
+            transform: scale(1);
+        }
+        50%{
+            transform: scale(1.5);
+        }
+        100%{
+            transform: scale(1);
+        }
+    }
+    .box:hover{
+        background-color: blue;
+        transform: scale(1.1);
+    }
+    .box:active{
+        background-color: green;
+        transform: scale(0.9);
+    }
+
+</style>
+<body>
+    <div class="box"></div>
+</body>
+</html>
